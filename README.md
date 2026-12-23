@@ -1,11 +1,10 @@
 # Trafik Videolarında Araç Anomali Tespiti
 
-> **Durum: Geliştirme aşamasında** · TÜBİTAK 2209-A araştırma projesi
+> **Durum: Geliştirme aşamasında** · TÜBİTAK 2209-A kapsamında desteklenen projem.
 
-Trafik kamerası görüntülerinde yasaklı araçları, uzun süre hareketsiz kalan
-araçları ve trafik yoğunluğunu tespit eden bir görüntü işleme sistemi.
+Trafik kamerası görüntülerinde yasaklı araçları, anomali durumlarını ve trafik yoğunluğunu tespit eden bir görüntü işleme sistemi.
 
-Sistem şu an kayıtlı videolar üzerinde geliştirilip test ediliyor. Sonraki aşamada
+Sistem şu an videolar üzerinde geliştirilip test ediliyor. Sonraki aşamada
 canlı şehir kameralarından gelen görüntülere entegre edilmesi hedefleniyor.
 
 **Kamera 1: Yasaklı araç tespiti**
@@ -38,6 +37,7 @@ canlı şehir kameralarından gelen görüntülere entegre edilmesi hedefleniyor
 - **Canlı şehir kamerası entegrasyonu:** Kameralardan gelen yayının anlık işlenmesi ve olayların düzenli aralıklarla raporlanması
 - Veritabanı ve mail raporları
 - Anomali tespitlerinin geliştirilmesi
+- Yoğunluk değerinin doğruluk durumunun geliştirilmesi
 
 ## Teknolojiler
 
