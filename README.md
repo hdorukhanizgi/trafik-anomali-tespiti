@@ -28,16 +28,17 @@ araçları ve trafik yoğunluğunu tespit eden bir görüntü işleme sistemi.
 ## Devam eden çalışmalar
 
 - Türkiye trafiğine özel veri setiyle model eğitimi (araç sınıfı karışmalarını azaltmak için)
-- Canlı kamera desteği
-- Veritabanı ve e-posta raporları
+- Canlı kamera entegrasyonu
+- Veritabanı ve mail raporları
+- Anomali tespitlerinin geliştirilmesi
 
 ## Teknolojiler
 
-Python · PyTorch (CUDA) · Ultralytics YOLOv8 · ByteTrack · OpenCV
+Python, PyTorch (CUDA), Ultralytics YOLOv8, ByteTrack, OpenCV
 
 ## Kaynak kod
 
-Proje devam ettiği için kaynak kod şu an gizlidir.
+Proje devam ettiği için kaynak kod proje bittiğinde paylaşılacaktır.
 
 ## Görüntü kaynağı
 
