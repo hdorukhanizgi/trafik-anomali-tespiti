@@ -39,10 +39,3 @@ Python, PyTorch (CUDA), Ultralytics YOLOv8, ByteTrack, OpenCV
 ## Kaynak kod
 
 Proje devam ettiği için kaynak kod proje bittiğinde paylaşılacaktır.
-
-## Görüntü kaynağı
-
-Demo, farklı kayıtlardan seçilmiş kesitlerden oluşur; bu yüzden sayaçlar sahne
-değişince farklı değerler gösterir. Görüntüler: [AI City Challenge](https://www.aicitychallenge.org/) 2021,
-Track 4 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Görüntüler kesilmiş,
-yeniden boyutlandırılmış ve üzerlerine tespit çizimleri eklenmiştir.
