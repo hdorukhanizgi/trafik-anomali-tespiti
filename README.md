@@ -5,11 +5,16 @@
 Trafik kamerası görüntülerinde yasaklı araçları, uzun süre hareketsiz kalan
 araçları ve trafik yoğunluğunu tespit eden bir görüntü işleme sistemi.
 
-[![Demo](demo.gif)](demo.mp4)
+Sistem şu an kayıtlı videolar üzerinde geliştirilip test ediliyor. Sonraki aşamada
+canlı şehir kameralarından gelen görüntülere entegre edilmesi hedefleniyor.
 
-**Demo videosu (33 sn)**
+**Kamera 1: Yasaklı araç tespiti**
 
-[![Demo videosu](demo_video.webp)](demo.mp4)
+[![Yasaklı araç tespiti](demo_ihlal.webp)](demo.mp4)
+
+**Kamera 2: Duran araç anomalisi**
+
+[![Duran araç anomalisi](demo_anomali.webp)](demo.mp4)
 
 | Renk | Anlamı |
 |---|---|
@@ -30,7 +35,7 @@ araçları ve trafik yoğunluğunu tespit eden bir görüntü işleme sistemi.
 ## Devam eden çalışmalar
 
 - Türkiye trafiğine özel veri setiyle model eğitimi (araç sınıfı karışmalarını azaltmak için)
-- Canlı kamera entegrasyonu
+- **Canlı şehir kamerası entegrasyonu:** Kameralardan gelen yayının anlık işlenmesi ve olayların düzenli aralıklarla raporlanması
 - Veritabanı ve mail raporları
 - Anomali tespitlerinin geliştirilmesi
 
