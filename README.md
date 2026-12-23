@@ -7,7 +7,9 @@ araçları ve trafik yoğunluğunu tespit eden bir görüntü işleme sistemi.
 
 [![Demo](demo.gif)](demo.mp4)
 
-**[▶ Demo videosunu izle (33 sn)](demo.mp4)**
+**Demo videosu (33 sn)**
+
+[![Demo videosu](demo_video.webp)](demo.mp4)
 
 | Renk | Anlamı |
 |---|---|
